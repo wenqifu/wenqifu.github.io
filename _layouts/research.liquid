@@ -58,6 +58,8 @@
         {%- if entry.key == 'wen2025clicks' %}
           <span>(online 2025)</span>
         {%- endif -%}
+      {%- elsif entry.key == 'zhou2026srjepa' or entry.key == 'wen2026secondchance' -%}
+        {{- entry.year -}}
       {%- else -%}
         {{- entry.note | split: ';' | first -}}
         {%- unless entry.note contains 'Submitted' %} · {{ entry.year }}{% endunless -%}
