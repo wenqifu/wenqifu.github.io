@@ -3,7 +3,6 @@
 {% assign work = site.data.featured_work | where: 'id', entry.key | first %}
 {% assign thumb = work.image %}
 {% if entry.key == 'khedri2025pruning' %}{% assign thumb = 'figures/khedri2025pruning-1.png' %}{% endif %}
-{% if entry.key == 'pinsky2025pareto' %}{% assign thumb = 'figures/pinsky2025pareto-1.png' %}{% endif %}
 <article
   id="{{ entry.key }}"
   class="research-row{% if work.featured %} research-highlight{% endif %}{% unless thumb %} research-no-image{% endunless %}"
@@ -37,16 +36,8 @@
           {{- author.first }}
           {{ author.last -}}
         {%- endif -%}
-        {%- if entry.key == 'wen2026predictor'
-          or entry.key == 'liu2026ocean'
-          or entry.key == 'pinsky2026estimation'
-          or entry.key == 'pinsky2025pareto'
-        -%}
+        {%- if entry.key == 'wen2026predictor' or entry.key == 'pinsky2026estimation' -%}
           {%- if forloop.index <= 2 -%}
-            <sup>*</sup>
-          {%- endif -%}
-        {%- elsif entry.key == 'zhou2026srjepa' -%}
-          {%- if forloop.index <= 3 -%}
             <sup>*</sup>
           {%- endif -%}
         {%- endif -%}
@@ -58,7 +49,9 @@
         {%- if entry.key == 'wen2025clicks' %}
           <span>(online 2025)</span>
         {%- endif -%}
-      {%- elsif entry.key == 'zhou2026srjepa' or entry.key == 'wen2026secondchance' -%}
+      {%- elsif entry.key == 'liu2026djepa' -%}
+        <strong>{{ entry.note }}</strong>
+      {%- elsif entry.key == 'wen2026secondchance' -%}
         {{- entry.year -}}
       {%- else -%}
         {{- entry.note | split: ';' | first -}}
@@ -71,8 +64,6 @@
       <p class="research-summary">Monitor, ground, and repair vision-language-action policies.</p>
     {% elsif entry.key == 'khedri2025pruning' %}
       <p class="research-summary">Examining how pruning and quantization affect graph neural networks.</p>
-    {% elsif entry.key == 'pinsky2025pareto' %}
-      <p class="research-summary">Interpret the Pareto index and Gini coefficient through mean absolute deviations and quantile functions.</p>
     {% endif %}
     <div class="research-links">
       {% if entry.doi -%}

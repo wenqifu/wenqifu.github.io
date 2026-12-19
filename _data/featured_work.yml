@@ -17,7 +17,7 @@
 - id: liu2026djepa
   title: "D-JEPA: A Decision-Aligned Latent World Model"
   topic: World models
-  description: Align latent predictions with decisions by comparing candidate futures together.
+  description: D-JEPA learns from the outcomes of candidate actions to rank which one is most likely to reach the goal.
   image: figures/liu2026djepa-1.png
   url: https://nebulis-lab.com/D-JEPA/
   link_label: Project website
@@ -30,14 +30,14 @@
   url: https://arxiv.org/abs/2608.02578
   link_label: Read the paper
 - id: zhou2026srjepa
-  title: "Beyond the Visible: Contextual Object Inference with SR-JEPA"
+  title: "SR-JEPA: Learning Predictive Latent State in 3D Scenes"
   topic: 3D representation learning
   description: Learn predictive latent state from the context and structure of 3D scenes.
   image: figures/srjepa-figure1.png
-  url: /publications/#zhou2026srjepa
+  url: https://arxiv.org/abs/2608.05774
   link_label: Publication details
 - id: liu2026ocean
-  title: "One Ocean, All Tasks: A Holistic Simulation Environment for Marine Robotics"
+  title: "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics"
   topic: Marine robotics
   description: A unified simulation environment combining ocean data and physics for marine robotics.
   image: demos/oceanenv-poster.webp

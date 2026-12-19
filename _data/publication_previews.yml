@@ -24,11 +24,6 @@ khedri2025pruning:
     kind: Concept illustration
   - image: figures/khedri2025pruning-1.png
     caption: "Global pruning: accuracy changes with sparsity across datasets."
-pinsky2025pareto:
-  - image: figures/pinsky2025pareto-1.png
-    caption: Income inequality as an area below the equality line.
-  - image: figures/pinsky2025pareto-2.png
-    caption: The same Gini coefficient through the quantile function.
 wen2025grades:
   - image: figures/wen2025grades-1.png
     caption: Freeze converged components while others continue training.
