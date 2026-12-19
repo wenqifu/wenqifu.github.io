@@ -53,8 +53,8 @@ ninja.data = [{
           description: "Multi-agent LLM system (v6.x) with Claude as orchestrator, five-mode operation, and structured state management. Built Paper Forge academic writing system on top.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/llm_orchestra/";
-            },},{id: "projects-one-ocean-all-tasks-a-holistic-simulation-environment-for-marine-robotics",
-          title: 'One Ocean, All Tasks: A Holistic Simulation Environment for Marine Robotics',
+            },},{id: "projects-one-ocean-many-tasks-a-data-grounded-simulation-suite-and-benchmark-for-marine-robotics",
+          title: 'One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics...',
           description: "A unified marine-robotics simulation environment integrating bathymetry, ocean physics, biodiversity, and pollution data for 3-DOF/6-DOF sim-to-real training.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/oceanenv/";
